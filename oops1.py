@@ -27,10 +27,8 @@ class Student:
             return "Fail"
 
 
-# Create list for students
 students = []
 
-# Take input for 3 students
 for i in range(3):
     print(f"\nEnter details of student {i+1}:")
     name = input("Enter name: ")
@@ -43,7 +41,7 @@ for i in range(3):
     students.append(s)
 
 
-# Display all student details
+
 print("\n--- All Students Details ---")
 for s in students:
     s.display()
@@ -51,7 +49,7 @@ for s in students:
     print("Result:", s.result())
 
 
-# Function to calculate class average
+
 def class_average(students):
     total = 0
     for s in students:
